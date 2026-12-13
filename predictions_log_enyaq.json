@@ -74267,5 +74267,158 @@
       }
     ],
     "OriginalCountryScoped": true
+  },
+  "aa55aaf3efc3b576": {
+    "ID": "aa55aaf3efc3b576",
+    "Modell": "Skoda Enyaq iV 85 Selection",
+    "Modellgruppe": "Enyaq 85",
+    "Bestelldatum": "29. Juli 2026",
+    "BestelldatumTS": 1785283200000,
+    "Status": "offen",
+    "LoggedAt": 1797194106700,
+    "ResolvedAt": null,
+    "ActualDate": null,
+    "ActualWaitDays": null,
+    "DeviationDays": null,
+    "CommunityEstimateDays": 215,
+    "CommunityEstimateDeviationDays": null,
+    "PredictedDate": 1800793120467.9526,
+    "PredictedRangeLowDate": 1798210032195.6025,
+    "PredictedRangeHighDate": 1803878616256.0576,
+    "PredictedP10Date": 1795837161518.9497,
+    "PredictedP90Date": 1805338752187.2417,
+    "PredictedP2_5Date": 1792916051594.1067,
+    "PredictedP97_5Date": 1808784000000.0,
+    "PredictedMedianDays": 180,
+    "PredictedRangeLowDays": 150,
+    "PredictedRangeHighDays": 215,
+    "PredictedP10Days": 122,
+    "PredictedP90Days": 232,
+    "PredictedP2_5Days": 88,
+    "PredictedP97_5Days": 272,
+    "ReferenceCount": 281,
+    "ReferenceQualityLabel": "gewichtete Referenzen (Land stark einbezogen)",
+    "ReferenceEraFrom": 1658448000000,
+    "ReferenceEraTo": 1777939200000,
+    "References": [
+      {
+        "Land": "Deutschland",
+        "WartezeitTage": 148
+      },
+      {
+        "Land": "Deutschland",
+        "WartezeitTage": 216
+      },
+      {
+        "Land": "Deutschland",
+        "WartezeitTage": 174
+      },
+      {
+        "Land": "Deutschland",
+        "WartezeitTage": 214
+      },
+      {
+        "Land": "Deutschland",
+        "WartezeitTage": 253
+      },
+      {
+        "Land": "Deutschland",
+        "WartezeitTage": 209
+      },
+      {
+        "Land": "Deutschland",
+        "WartezeitTage": 215
+      },
+      {
+        "Land": "Deutschland",
+        "WartezeitTage": 225
+      },
+      {
+        "Land": "Deutschland",
+        "WartezeitTage": 222
+      },
+      {
+        "Land": "Deutschland",
+        "WartezeitTage": 214
+      },
+      {
+        "Land": "Deutschland",
+        "WartezeitTage": 191
+      },
+      {
+        "Land": "Deutschland",
+        "WartezeitTage": 219
+      }
+    ],
+    "CountryScoped": true,
+    "OriginalPredictedDate": 1800793120467.9526,
+    "OriginalPredictedRangeLowDate": 1798210032195.6025,
+    "OriginalPredictedRangeHighDate": 1803878616256.0576,
+    "OriginalPredictedP10Date": 1795837161518.9497,
+    "OriginalPredictedP90Date": 1805338752187.2417,
+    "OriginalPredictedP2_5Date": 1792916051594.1067,
+    "OriginalPredictedP97_5Date": 1808784000000.0,
+    "OriginalPredictedMedianDays": 180,
+    "OriginalPredictedRangeLowDays": 150,
+    "OriginalPredictedRangeHighDays": 215,
+    "OriginalPredictedP10Days": 122,
+    "OriginalPredictedP90Days": 232,
+    "OriginalPredictedP2_5Days": 88,
+    "OriginalPredictedP97_5Days": 272,
+    "OriginalReferenceCount": 281,
+    "OriginalReferenceQualityLabel": "gewichtete Referenzen (Land stark einbezogen)",
+    "OriginalReferenceEraFrom": 1658448000000,
+    "OriginalReferenceEraTo": 1777939200000,
+    "OriginalReferences": [
+      {
+        "Land": "Deutschland",
+        "WartezeitTage": 148
+      },
+      {
+        "Land": "Deutschland",
+        "WartezeitTage": 216
+      },
+      {
+        "Land": "Deutschland",
+        "WartezeitTage": 174
+      },
+      {
+        "Land": "Deutschland",
+        "WartezeitTage": 214
+      },
+      {
+        "Land": "Deutschland",
+        "WartezeitTage": 253
+      },
+      {
+        "Land": "Deutschland",
+        "WartezeitTage": 209
+      },
+      {
+        "Land": "Deutschland",
+        "WartezeitTage": 215
+      },
+      {
+        "Land": "Deutschland",
+        "WartezeitTage": 225
+      },
+      {
+        "Land": "Deutschland",
+        "WartezeitTage": 222
+      },
+      {
+        "Land": "Deutschland",
+        "WartezeitTage": 214
+      },
+      {
+        "Land": "Deutschland",
+        "WartezeitTage": 191
+      },
+      {
+        "Land": "Deutschland",
+        "WartezeitTage": 219
+      }
+    ],
+    "OriginalCountryScoped": true
   }
 }
