@@ -2878,28 +2878,24 @@
     "ActualDate": null,
     "ActualWaitDays": null,
     "DeviationDays": null,
-    "PredictedDate": 1795701208103.1675,
-    "PredictedRangeLowDate": 1794059608103.1675,
-    "PredictedRangeHighDate": 1798034008103.1675,
-    "PredictedMedianDays": 137,
-    "PredictedRangeLowDays": 118,
-    "PredictedRangeHighDays": 164,
-    "ReferenceCount": 97,
+    "PredictedDate": 1795831467510.2166,
+    "PredictedRangeLowDate": 1794501878060.8938,
+    "PredictedRangeHighDate": 1798623187812.519,
+    "PredictedMedianDays": 138,
+    "PredictedRangeLowDays": 123,
+    "PredictedRangeHighDays": 170,
+    "ReferenceCount": 96,
     "ReferenceQualityLabel": "gewichtete Referenzen (Land stark einbezogen)",
     "ReferenceEraFrom": 1736467200000,
     "ReferenceEraTo": 1781740800000,
     "References": [
       {
         "Land": "Deutschland",
-        "WartezeitTage": 188
+        "WartezeitTage": 140
       },
       {
         "Land": "Deutschland",
-        "WartezeitTage": 139
-      },
-      {
-        "Land": "Deutschland",
-        "WartezeitTage": 119
+        "WartezeitTage": 140
       },
       {
         "Land": "Deutschland",
@@ -2915,11 +2911,23 @@
       },
       {
         "Land": "Deutschland",
-        "WartezeitTage": 82
+        "WartezeitTage": 135
       },
       {
         "Land": "Deutschland",
-        "WartezeitTage": 113
+        "WartezeitTage": 133
+      },
+      {
+        "Land": "Deutschland",
+        "WartezeitTage": 230
+      },
+      {
+        "Land": "Deutschland",
+        "WartezeitTage": 188
+      },
+      {
+        "Land": "Deutschland",
+        "WartezeitTage": 133
       },
       {
         "Land": "Deutschland",
@@ -2927,27 +2935,19 @@
       },
       {
         "Land": "Deutschland",
-        "WartezeitTage": 140
-      },
-      {
-        "Land": "Deutschland",
-        "WartezeitTage": 124
-      },
-      {
-        "Land": "Deutschland",
-        "WartezeitTage": 141
+        "WartezeitTage": 139
       }
     ],
     "PredictionUpdatedAt": 1786950606347,
     "CountryScoped": true,
-    "PredictedP10Date": 1791816623576.0444,
-    "PredictedP90Date": 1800418610820.5137,
-    "PredictedP2_5Date": 1790659046904.6584,
-    "PredictedP97_5Date": 1803635703314.0315,
-    "PredictedP10Days": 92,
+    "PredictedP10Date": 1793552836063.1794,
+    "PredictedP90Date": 1800430754829.0085,
+    "PredictedP2_5Date": 1791257844777.073,
+    "PredictedP97_5Date": 1804102085069.3667,
+    "PredictedP10Days": 112,
     "PredictedP90Days": 191,
-    "PredictedP2_5Days": 78,
-    "PredictedP97_5Days": 228,
+    "PredictedP2_5Days": 85,
+    "PredictedP97_5Days": 234,
     "OriginalPredictedDate": 1798927200000,
     "OriginalPredictedRangeLowDate": 1793311200000,
     "OriginalPredictedRangeHighDate": 1800655200000,
@@ -86598,14 +86598,14 @@
     "DeviationDays": null,
     "CommunityEstimateDays": 488,
     "CommunityEstimateDeviationDays": null,
-    "PredictedDate": 1795055140653.754,
-    "PredictedRangeLowDate": 1792978766534.4922,
-    "PredictedRangeHighDate": 1797309797233.3767,
-    "PredictedP10Date": 1790467913830.5735,
-    "PredictedP90Date": 1799517038426.786,
-    "PredictedP2_5Date": 1787815715039.7205,
-    "PredictedP97_5Date": 1800831615978.6477,
-    "PredictedMedianDays": 188,
+    "PredictedDate": 1794995250605.7397,
+    "PredictedRangeLowDate": 1792975121569.736,
+    "PredictedRangeHighDate": 1797303982136.1572,
+    "PredictedP10Date": 1790496199388.888,
+    "PredictedP90Date": 1799520035580.9458,
+    "PredictedP2_5Date": 1787814654625.9739,
+    "PredictedP97_5Date": 1800828276788.3376,
+    "PredictedMedianDays": 187,
     "PredictedRangeLowDays": 164,
     "PredictedRangeHighDays": 214,
     "PredictedP10Days": 135,
@@ -86627,11 +86627,15 @@
       },
       {
         "Land": "Deutschland",
-        "WartezeitTage": 129
+        "WartezeitTage": 204
       },
       {
         "Land": "Deutschland",
-        "WartezeitTage": 204
+        "WartezeitTage": 211
+      },
+      {
+        "Land": "Deutschland",
+        "WartezeitTage": 129
       },
       {
         "Land": "Deutschland",
@@ -86639,7 +86643,7 @@
       },
       {
         "Land": "Deutschland",
-        "WartezeitTage": 211
+        "WartezeitTage": 126
       },
       {
         "Land": "Deutschland",
@@ -86647,11 +86651,7 @@
       },
       {
         "Land": "Deutschland",
-        "WartezeitTage": 126
-      },
-      {
-        "Land": "Deutschland",
-        "WartezeitTage": 211
+        "WartezeitTage": 180
       },
       {
         "Land": "Deutschland",
@@ -86659,11 +86659,11 @@
       },
       {
         "Land": "Deutschland",
-        "WartezeitTage": 180
+        "WartezeitTage": 200
       },
       {
         "Land": "Deutschland",
-        "WartezeitTage": 186
+        "WartezeitTage": 171
       }
     ],
     "CountryScoped": true,
