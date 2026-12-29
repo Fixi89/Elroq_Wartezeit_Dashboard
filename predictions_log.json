@@ -53351,13 +53351,13 @@
     "ActualDate": null,
     "ActualWaitDays": null,
     "DeviationDays": null,
-    "PredictedDate": 1799701941186.018,
-    "PredictedRangeLowDate": 1797109941186.018,
-    "PredictedRangeHighDate": 1801825824766.135,
-    "PredictedP10Date": 1791666741186.018,
-    "PredictedP90Date": 1804134078457.4094,
-    "PredictedP2_5Date": 1790136520869.6345,
-    "PredictedP97_5Date": 1805749941186.018,
+    "PredictedDate": 1799699561710.0625,
+    "PredictedRangeLowDate": 1797107561710.0625,
+    "PredictedRangeHighDate": 1801823445290.1794,
+    "PredictedP10Date": 1791664361710.0625,
+    "PredictedP90Date": 1804131698981.4539,
+    "PredictedP2_5Date": 1790134141393.679,
+    "PredictedP97_5Date": 1805747561710.0625,
     "PredictedMedianDays": 196,
     "PredictedRangeLowDays": 166,
     "PredictedRangeHighDays": 220,
@@ -56580,17 +56580,17 @@
     "DeviationDays": null,
     "CommunityEstimateDays": null,
     "CommunityEstimateDeviationDays": null,
-    "PredictedDate": 1799680616035.501,
-    "PredictedRangeLowDate": 1797779816035.501,
-    "PredictedRangeHighDate": 1802331163494.3176,
-    "PredictedP10Date": 1793795197467.4106,
-    "PredictedP90Date": 1804418427220.4985,
-    "PredictedP2_5Date": 1789485416035.501,
-    "PredictedP97_5Date": 1806945689624.3252,
+    "PredictedDate": 1799678357389.7766,
+    "PredictedRangeLowDate": 1797777557389.7766,
+    "PredictedRangeHighDate": 1802328904848.5933,
+    "PredictedP10Date": 1793792938821.686,
+    "PredictedP90Date": 1804416168574.7742,
+    "PredictedP2_5Date": 1789483157389.7766,
+    "PredictedP97_5Date": 1806943430978.6008,
     "PredictedMedianDays": 193,
     "PredictedRangeLowDays": 171,
     "PredictedRangeHighDays": 223,
-    "PredictedP10Days": 125,
+    "PredictedP10Days": 124,
     "PredictedP90Days": 247,
     "PredictedP2_5Days": 75,
     "PredictedP97_5Days": 277,
@@ -76898,13 +76898,13 @@
     "DeviationDays": null,
     "CommunityEstimateDays": 242,
     "CommunityEstimateDeviationDays": null,
-    "PredictedDate": 1799517943865.3071,
-    "PredictedRangeLowDate": 1797272170659.5686,
-    "PredictedRangeHighDate": 1801937143865.3071,
-    "PredictedP10Date": 1792235248238.3682,
-    "PredictedP90Date": 1804233807202.7273,
-    "PredictedP2_5Date": 1789971941801.1926,
-    "PredictedP97_5Date": 1806007257087.8567,
+    "PredictedDate": 1799515617608.2847,
+    "PredictedRangeLowDate": 1797269844402.5461,
+    "PredictedRangeHighDate": 1801934817608.2847,
+    "PredictedP10Date": 1792232921981.3457,
+    "PredictedP90Date": 1804231480945.7046,
+    "PredictedP2_5Date": 1789969615544.1702,
+    "PredictedP97_5Date": 1806004930830.8342,
     "PredictedMedianDays": 194,
     "PredictedRangeLowDays": 168,
     "PredictedRangeHighDays": 222,
@@ -86446,13 +86446,13 @@
     "DeviationDays": null,
     "CommunityEstimateDays": 217,
     "CommunityEstimateDeviationDays": null,
-    "PredictedDate": 1799058531592.3088,
-    "PredictedRangeLowDate": 1796293731592.3088,
-    "PredictedRangeHighDate": 1801648873525.771,
-    "PredictedP10Date": 1790626431373.407,
-    "PredictedP90Date": 1804086152378.0332,
-    "PredictedP2_5Date": 1789208931592.3088,
-    "PredictedP97_5Date": 1805711331592.3088,
+    "PredictedDate": 1799056335700.3657,
+    "PredictedRangeLowDate": 1796291535700.3657,
+    "PredictedRangeHighDate": 1801646677633.828,
+    "PredictedP10Date": 1790624235481.4639,
+    "PredictedP90Date": 1804083956486.09,
+    "PredictedP2_5Date": 1789206735700.3657,
+    "PredictedP97_5Date": 1805709135700.3657,
     "PredictedMedianDays": 188,
     "PredictedRangeLowDays": 156,
     "PredictedRangeHighDays": 218,
@@ -91066,13 +91066,13 @@
     "DeviationDays": null,
     "CommunityEstimateDays": 243,
     "CommunityEstimateDeviationDays": null,
-    "PredictedDate": 1799517943865.3071,
-    "PredictedRangeLowDate": 1797272170659.5686,
-    "PredictedRangeHighDate": 1801937143865.3071,
-    "PredictedP10Date": 1792235248238.3682,
-    "PredictedP90Date": 1804233807202.7273,
-    "PredictedP2_5Date": 1789971941801.1926,
-    "PredictedP97_5Date": 1806007257087.8567,
+    "PredictedDate": 1799515617608.2847,
+    "PredictedRangeLowDate": 1797269844402.5461,
+    "PredictedRangeHighDate": 1801934817608.2847,
+    "PredictedP10Date": 1792232921981.3457,
+    "PredictedP90Date": 1804231480945.7046,
+    "PredictedP2_5Date": 1789969615544.1702,
+    "PredictedP97_5Date": 1806004930830.8342,
     "PredictedMedianDays": 194,
     "PredictedRangeLowDays": 168,
     "PredictedRangeHighDays": 222,
@@ -92136,9 +92136,9 @@
     "Modellgruppe": "Elroq 85",
     "Bestelldatum": "3. Juli 2026",
     "BestelldatumTS": 1783036800000,
-    "Status": "offen",
+    "Status": "entfernt",
     "LoggedAt": 1798470129521,
-    "ResolvedAt": null,
+    "ResolvedAt": 1798553440127,
     "ActualDate": null,
     "ActualWaitDays": null,
     "DeviationDays": null,
@@ -92397,6 +92397,160 @@
       {
         "Land": "Deutschland",
         "WartezeitTage": 83
+      },
+      {
+        "Land": "Deutschland",
+        "WartezeitTage": 160
+      },
+      {
+        "Land": "Deutschland",
+        "WartezeitTage": 195
+      },
+      {
+        "Land": "Deutschland",
+        "WartezeitTage": 153
+      },
+      {
+        "Land": "Deutschland",
+        "WartezeitTage": 191
+      },
+      {
+        "Land": "Deutschland",
+        "WartezeitTage": 214
+      },
+      {
+        "Land": "Deutschland",
+        "WartezeitTage": 242
+      },
+      {
+        "Land": "Deutschland",
+        "WartezeitTage": 239
+      },
+      {
+        "Land": "Deutschland",
+        "WartezeitTage": 165
+      },
+      {
+        "Land": "Deutschland",
+        "WartezeitTage": 160
+      }
+    ],
+    "OriginalCountryScoped": true
+  },
+  "0d4404fecc857490": {
+    "ID": "0d41f35b0aad0f24",
+    "Fingerprint": "0d4404fecc857490",
+    "Modell": "Skoda Elroq 85 Selection",
+    "Modellgruppe": "Elroq 85",
+    "Bestelldatum": "29. Juni 2026",
+    "BestelldatumTS": 1782691200000,
+    "Status": "offen",
+    "LoggedAt": 1798553440127,
+    "ResolvedAt": null,
+    "ActualDate": null,
+    "ActualWaitDays": null,
+    "DeviationDays": null,
+    "CommunityEstimateDays": 275,
+    "CommunityEstimateDeviationDays": null,
+    "PredictedDate": 1799615541186.018,
+    "PredictedRangeLowDate": 1797023541186.018,
+    "PredictedRangeHighDate": 1801740293589.7673,
+    "PredictedP10Date": 1791618297275.6538,
+    "PredictedP90Date": 1804048253800.5317,
+    "PredictedP2_5Date": 1790049630208.6333,
+    "PredictedP97_5Date": 1805663541186.018,
+    "PredictedMedianDays": 196,
+    "PredictedRangeLowDays": 166,
+    "PredictedRangeHighDays": 220,
+    "PredictedP10Days": 103,
+    "PredictedP90Days": 247,
+    "PredictedP2_5Days": 85,
+    "PredictedP97_5Days": 266,
+    "ReferenceCount": 447,
+    "ReferenceQualityLabel": "gewichtete Referenzen (Land stark einbezogen)",
+    "ReferenceEraFrom": 1728000000000,
+    "ReferenceEraTo": 1783382400000,
+    "References": [
+      {
+        "Land": "Deutschland",
+        "WartezeitTage": 83
+      },
+      {
+        "Land": "Deutschland",
+        "WartezeitTage": 252
+      },
+      {
+        "Land": "Deutschland",
+        "WartezeitTage": 219
+      },
+      {
+        "Land": "Deutschland",
+        "WartezeitTage": 160
+      },
+      {
+        "Land": "Deutschland",
+        "WartezeitTage": 195
+      },
+      {
+        "Land": "Deutschland",
+        "WartezeitTage": 153
+      },
+      {
+        "Land": "Deutschland",
+        "WartezeitTage": 191
+      },
+      {
+        "Land": "Deutschland",
+        "WartezeitTage": 214
+      },
+      {
+        "Land": "Deutschland",
+        "WartezeitTage": 242
+      },
+      {
+        "Land": "Deutschland",
+        "WartezeitTage": 239
+      },
+      {
+        "Land": "Deutschland",
+        "WartezeitTage": 165
+      },
+      {
+        "Land": "Deutschland",
+        "WartezeitTage": 160
+      }
+    ],
+    "CountryScoped": true,
+    "OriginalPredictedDate": 1799615541186.018,
+    "OriginalPredictedRangeLowDate": 1797023541186.018,
+    "OriginalPredictedRangeHighDate": 1801740293589.7673,
+    "OriginalPredictedP10Date": 1791618297275.6538,
+    "OriginalPredictedP90Date": 1804048253800.5317,
+    "OriginalPredictedP2_5Date": 1790049630208.6333,
+    "OriginalPredictedP97_5Date": 1805663541186.018,
+    "OriginalPredictedMedianDays": 196,
+    "OriginalPredictedRangeLowDays": 166,
+    "OriginalPredictedRangeHighDays": 220,
+    "OriginalPredictedP10Days": 103,
+    "OriginalPredictedP90Days": 247,
+    "OriginalPredictedP2_5Days": 85,
+    "OriginalPredictedP97_5Days": 266,
+    "OriginalReferenceCount": 447,
+    "OriginalReferenceQualityLabel": "gewichtete Referenzen (Land stark einbezogen)",
+    "OriginalReferenceEraFrom": 1728000000000,
+    "OriginalReferenceEraTo": 1783382400000,
+    "OriginalReferences": [
+      {
+        "Land": "Deutschland",
+        "WartezeitTage": 83
+      },
+      {
+        "Land": "Deutschland",
+        "WartezeitTage": 252
+      },
+      {
+        "Land": "Deutschland",
+        "WartezeitTage": 219
       },
       {
         "Land": "Deutschland",
